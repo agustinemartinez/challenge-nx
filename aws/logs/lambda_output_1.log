@@ -1,0 +1,46 @@
+Status: Succeeded
+Test Event Name: RunCheck
+
+Response:
+{
+  "createMaxDays": 0,
+  "lastUsedMaxDays": 90,
+  "findings": [
+    {
+      "UserName": "bot_si",
+      "AccessKeyId": "AKIAWWNY3JXEZZ2KWVMW",
+      "KeyStatus": "Active",
+      "CreateDate": "2026-01-09T22:37:34+00:00",
+      "LastUsedDate": null,
+      "IsOlderThanLimit": true,
+      "IsInactive": false
+    },
+    {
+      "UserName": "bot_si",
+      "AccessKeyId": "AKIAWWNY3JXEVYFP7JWI",
+      "KeyStatus": "Active",
+      "CreateDate": "2026-01-09T22:37:12+00:00",
+      "LastUsedDate": "2026-01-09T23:08:00+00:00",
+      "IsOlderThanLimit": true,
+      "IsInactive": false
+    },
+    {
+      "UserName": "portal_si",
+      "AccessKeyId": "AKIAWWNY3JXE4AKVLNUY",
+      "KeyStatus": "Active",
+      "CreateDate": "2026-01-09T22:35:09+00:00",
+      "LastUsedDate": null,
+      "IsOlderThanLimit": true,
+      "IsInactive": false
+    }
+  ]
+}
+
+The area below shows the last 4 KB of the execution log.
+
+Function Logs:
+START RequestId: 49b6d2b1-92b2-4d57-b6af-0a2e6c2ed9c5 Version: $LATEST
+END RequestId: 49b6d2b1-92b2-4d57-b6af-0a2e6c2ed9c5
+REPORT RequestId: 49b6d2b1-92b2-4d57-b6af-0a2e6c2ed9c5	Duration: 929.26 ms	Billed Duration: 1462 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 531.97 ms
+
+Request ID: 49b6d2b1-92b2-4d57-b6af-0a2e6c2ed9c5

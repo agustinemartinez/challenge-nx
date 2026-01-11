@@ -1,0 +1,28 @@
+Status: Succeeded
+Test Event Name: RunCheck
+
+Response:
+{
+  "createMaxDays": 90,
+  "lastUsedMaxDays": 0,
+  "findings": [
+    {
+      "UserName": "bot_si",
+      "AccessKeyId": "AKIAWWNY3JXEVYFP7JWI",
+      "KeyStatus": "Active",
+      "CreateDate": "2026-01-09T22:37:12+00:00",
+      "LastUsedDate": "2026-01-09T23:08:00+00:00",
+      "IsOlderThanLimit": false,
+      "IsInactive": true
+    }
+  ]
+}
+
+The area below shows the last 4 KB of the execution log.
+
+Function Logs:
+START RequestId: f653ebec-9296-4acc-adbf-89a977ef00c8 Version: $LATEST
+END RequestId: f653ebec-9296-4acc-adbf-89a977ef00c8
+REPORT RequestId: f653ebec-9296-4acc-adbf-89a977ef00c8	Duration: 909.58 ms	Billed Duration: 1407 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 497.03 ms
+
+Request ID: f653ebec-9296-4acc-adbf-89a977ef00c8
