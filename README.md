@@ -50,4 +50,7 @@ El script se ejecuta en una Lambda y retorna un JSON con los resultados.
 
 3. n8n ejecuta el script en python, el cual descarga el csv, lo procesa y genera el archivo de log correspondiente
 
-4. n8n sube el archivo de log a un bucket y simultaneamente lo envía adjunto en un email
+4. n8n sube el archivo de log a un bucket y simultaneamente envía un mail de notificación con el archivo adjunto
+
+<img width="782" height="436" alt="image" src="https://github.com/user-attachments/assets/090fc718-d3ac-4695-91d3-ba13956a619b" />
+
